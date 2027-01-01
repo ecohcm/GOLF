@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VIET GOLF | 베트남 호치민 골프 투어·부킹</title>
+<title>vhk GOLF | 베트남 호치민 골프 투어·부킹</title>
 <meta name="description" content="호치민 골프장 부킹부터 전용 차량, 한국어 1:1 케어까지. 베트남 현지 법인과 중간 수수료 없이 직접 예약하세요.">
-<meta property="og:title" content="VIET GOLF | 베트남 호치민 골프 투어">
+<meta property="og:title" content="vhk GOLF | 베트남 호치민 골프 투어">
 <meta property="og:description" content="부킹부터 전용 차량, 한국어 1:1 케어까지. 현지 법인 직접 예약.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1632946269126-0f8edbe8b068?auto=format&fit=crop&w=1200&h=630&q=75">
 <meta name="theme-color" content="#0F3D2E">
@@ -55,7 +55,6 @@ tailwind.config = {
   .sheet { @apply m-0 mx-auto mt-auto max-h-[92dvh] w-full max-w-none overflow-y-auto rounded-t-2xl bg-white p-0 text-ink sm:my-auto sm:max-w-lg sm:rounded-2xl; }
   .sheet::backdrop { background: rgba(8, 28, 21, .62); }
   .x { @apply grid h-11 w-11 shrink-0 place-items-center rounded-full text-mute hover:bg-green-soft hover:text-green; }
-  .copy { @apply min-h-[40px] shrink-0 rounded-md border border-green/30 px-3 text-sm font-semibold text-green hover:bg-green-soft; }
 }
 select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F3D2E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 20px; }
 .scroll-x { scrollbar-width: none; } .scroll-x::-webkit-scrollbar { display: none; }
@@ -64,7 +63,6 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
 .faq-body > div { overflow: hidden; }
 [aria-expanded="true"] .faq-mark { transform: rotate(45deg); }
 .faq-item.open .faq-body { grid-template-rows: 1fr; visibility: visible; }
-#toast { position: fixed; inset: auto 0 104px; margin: 0 auto; width: max-content; max-width: calc(100vw - 40px); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } html { scroll-behavior: auto !important; } }
 </style>
 </head>
@@ -72,8 +70,6 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
 
 <!-- 아이콘 -->
 <svg width="0" height="0" class="absolute" aria-hidden="true">
-  <symbol id="i-kakao" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3.5C6.5 3.5 2 7 2 11.300c0 2.800 1.900 5.200 4.700 6.600l-.9 3.400c-.1.400.300.600.6.400l4-2.700c.5.100 1 .1 1.600.1 5.500 0 10-3.500 10-7.800S17.500 3.500 12 3.500Z"/></symbol>
-  <symbol id="i-tele" viewBox="0 0 24 24"><path fill="currentColor" d="M21.600 3.300 2.700 10.600c-1 .4-1 1.700.1 2l4.700 1.500 1.800 5.600c.2.700 1.100.9 1.600.4l2.600-2.500 4.700 3.500c.7.500 1.600.1 1.800-.7l3.100-15.600c.2-1-.6-1.800-1.500-1.500ZM9.900 14.600l-.4 3-1.200-4.100 9.200-6.300-7.600 7.400Z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
   <symbol id="i-minus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M7 12h10"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
@@ -84,7 +80,7 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
 <header class="sticky top-0 z-40 border-b border-line bg-white">
   <div class="wrap flex h-16 items-center justify-between gap-4">
     <a href="#top" class="flex items-center gap-2 whitespace-nowrap font-serif text-xl font-bold text-green">
-      <svg class="h-6 w-6 text-gold" aria-hidden="true"><use href="#i-flag"/></svg>VIET GOLF
+      <svg class="h-6 w-6 text-gold" aria-hidden="true"><use href="#i-flag"/></svg>vhk GOLF
     </a>
     <nav class="hidden items-center gap-7 text-[15px] font-medium lg:flex" aria-label="주 메뉴">
       <a class="hover:text-gold-dark" href="#courses">골프장 소개</a>
@@ -94,7 +90,7 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
       <a class="hover:text-gold-dark" href="#faq">자주 묻는 질문</a>
     </nav>
     <div class="flex items-center gap-1">
-      <button type="button" data-contact class="btn-green !min-h-[44px] whitespace-nowrap !px-4 text-[15px]">실시간 예약 문의</button>
+      <a href="#booking" class="btn-green !min-h-[44px] whitespace-nowrap !px-4 text-[15px]">실시간 예약 문의</a>
       <button type="button" id="menuBtn" class="grid h-11 w-11 place-items-center text-green lg:hidden" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
         <svg class="h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -121,28 +117,28 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
   <div class="absolute inset-0 -z-10 bg-gradient-to-t from-green-deep via-green-deep/75 to-green-deep/15 md:bg-gradient-to-r md:via-green-deep/70 md:to-transparent"></div>
   <div class="wrap pb-10 pt-40 text-white md:py-24">
     <h1 class="max-w-[14em] font-serif text-[2rem] font-bold leading-[1.35] md:text-5xl md:leading-[1.3]">호치민 명문 골프,<br>현지 법인 직거래로 가장 합리적이고 편안하게</h1>
-    <p class="mt-5 max-w-xl text-[17px] leading-relaxed text-white/90 md:text-xl md:leading-relaxed">부킹부터 전용 차량, 한국어 1:1 케어까지. 중간 수수료 없는 직접 예약을 경험하세요.</p>
+    <p class="mt-5 max-w-xl text-[17px] leading-relaxed text-white/90 md:text-xl md:leading-relaxed">부킹부터 전용 차량, 한국어 1:1 케어까지. 중간 수수료 없는 예약.</p>
     <div class="mt-8 flex flex-col gap-3 sm:flex-row">
       <a href="#packages" class="btn-gold !min-h-[54px] px-7 text-[17px]">인기 패키지 보기</a>
-      <button type="button" data-contact class="btn !min-h-[54px] border border-white/60 px-7 text-[17px] text-white hover:bg-white/10">1:1 견적 상담</button>
+      <a href="#booking" class="btn !min-h-[54px] border border-white/60 px-7 text-[17px] text-white hover:bg-white/10">견적 신청하기</a>
     </div>
   </div>
 </section>
 
 <!-- 3) 신뢰도 배지 -->
-<section aria-label="VIET GOLF를 믿을 수 있는 이유" class="border-b border-line bg-white">
+<section aria-label="vhk GOLF를 믿을 수 있는 이유" class="border-b border-line bg-white">
   <ul class="wrap grid divide-y divide-line md:grid-cols-3 md:divide-x md:divide-y-0">
     <li class="flex gap-4 py-5 md:py-8 md:pr-8">
       <svg class="mt-0.5 h-7 w-7 shrink-0 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 21V5l8-2v18M12 8l8 2v11M2 21h20M7.500 8v0M7.500 12v0M7.500 16v0M16 13v0M16 17v0"/></svg>
       <div><h2 class="font-bold text-green">베트남 정식 법인 운영</h2><p class="mt-1 text-[15px] text-mute">VAT 세금계산서 발행 가능</p></div>
     </li>
     <li class="flex gap-4 py-5 md:px-8 md:py-8">
-      <svg class="mt-0.5 h-7 w-7 shrink-0 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM20 14v2M14 20h2M18 18h2v2h-2z"/></svg>
-      <div><h2 class="font-bold text-green">VietQR·계좌이체 정산</h2><p class="mt-1 text-[15px] text-mute">베트남 현지 계좌와 한국 계좌 모두 지원</p></div>
+      <svg class="mt-0.5 h-7 w-7 shrink-0 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M18 9V5H6a2 2 0 0 0 0 4h14v10H6a2 2 0 0 1-2-2V7M16 14v0"/></svg>
+      <div><h2 class="font-bold text-green">상담 후 결제&nbsp;방식&nbsp;선택</h2><p class="mt-1 text-[15px] text-mute">견적을 확인한&nbsp;뒤 담당자와&nbsp;결정</p></div>
     </li>
     <li class="flex gap-4 py-5 md:py-8 md:pl-8">
       <svg class="mt-0.5 h-7 w-7 shrink-0 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5.500A1.500 1.500 0 0 1 4 17.500V14ZM20 14h-3v5h1.500a1.500 1.500 0 0 0 1.500-1.500V14ZM18 19c0 1.500-2 2.500-5 2.500"/></svg>
-      <div><h2 class="font-bold text-green">24시간 한국어 현지 케어</h2><p class="mt-1 text-[15px] text-mute">카카오톡·텔레그램·Zalo</p></div>
+      <div><h2 class="font-bold text-green">24시간 한국어 현지 케어</h2><p class="mt-1 text-[15px] text-mute">예약부터 라운딩까지 한국어로 안내</p></div>
     </li>
   </ul>
 </section>
@@ -150,8 +146,8 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
 <!-- 4) 골프장 라인업 -->
 <section id="courses" class="py-16 md:py-24">
   <div class="wrap">
-    <h2 class="h2">숙소에서 가까운 골프장부터 골라보세요</h2>
-    <p class="lead">출발지를 고르면 이동시간이 짧은 순서로 정렬됩니다. 요금은 그린피·캐디피·카트비를 포함한 1인 예상가입니다.</p>
+    <h2 class="h2">타오디엔에서 가까운 골프장부터 골라보세요</h2>
+    <p class="lead">이동시간은 타오디엔(2군) 출발 기준이며, 가까운 순서로 보여드립니다. 요금은 그린피·캐디피·카트비를 포함한 1인 예상가입니다.</p>
 
     <div class="mt-7 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
       <div id="courseFilters" class="scroll-x -mx-5 flex gap-2 overflow-x-auto px-5 py-1 lg:mx-0 lg:px-0" role="group" aria-label="지역별 골프장 필터">
@@ -159,10 +155,6 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
         <button type="button" class="chip" data-area="city" aria-pressed="false">시내·투득</button>
         <button type="button" class="chip" data-area="binhduong" aria-pressed="false">빈즈엉</button>
         <button type="button" class="chip" data-area="dongnai" aria-pressed="false">동나이</button>
-      </div>
-      <div id="originToggle" class="grid grid-cols-2 rounded-md border border-line bg-white p-1 text-[15px] font-semibold lg:w-72" role="group" aria-label="출발지">
-        <button type="button" data-origin="d1" aria-pressed="true" class="min-h-[44px] rounded text-mute aria-pressed:bg-green-soft aria-pressed:text-green">1군 출발</button>
-        <button type="button" data-origin="pmh" aria-pressed="false" class="min-h-[44px] rounded text-mute aria-pressed:bg-green-soft aria-pressed:text-green">푸미흥 출발</button>
       </div>
     </div>
     <p id="courseCount" class="sr-only" aria-live="polite"></p>
@@ -188,7 +180,7 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
          src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1000&h=750&q=70">
     <div>
       <h2 class="h2">공항에서 골프장, 다시 숙소까지 전용 차량으로</h2>
-      <p class="lead">골프백과 캐리어까지 고려해 차량을 배정합니다. 기사 연락처와 차량 번호는 출발 전에 메신저로 보내드립니다.</p>
+      <p class="lead">골프백과 캐리어까지 고려해 차량을 배정합니다. 기사 연락처와 차량 번호는 출발 전에 미리 알려드립니다.</p>
       <table class="mt-7 w-full text-left text-[15px]">
         <caption class="sr-only">인원별 추천 차량</caption>
         <thead><tr class="border-b-2 border-green text-green"><th class="py-3 pr-3 font-semibold">인원</th><th class="py-3 pr-3 font-semibold">추천 차량</th><th class="py-3 font-semibold">적합한 일정</th></tr></thead>
@@ -242,8 +234,8 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
             </div></fieldset>
         </div>
         <div><label class="label" for="fNote">요청 사항 <span class="font-normal text-mute">(선택)</span></label><textarea class="field min-h-[104px] py-3" id="fNote" name="note" maxlength="500" placeholder="희망 티오프 시간, 숙소 위치, 렌탈클럽 등을 적어주세요."></textarea></div>
-        <fieldset><legend class="label">결제 방식</legend>
-          <div id="payOptions" class="grid gap-2"></div></fieldset>
+        <div><p class="label">결제 방식</p>
+          <div class="rounded-md border border-green bg-green-soft px-4 py-3.5"><p id="payName" class="font-semibold"></p><p id="payDesc" class="text-sm text-mute"></p></div></div>
       </div>
 
       <!-- 예상 금액: 스코어카드 -->
@@ -268,8 +260,8 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
   <div class="wrap grid gap-8 lg:grid-cols-[300px_1fr] lg:gap-16">
     <div>
       <h2 class="h2">자주 묻는 질문</h2>
-      <p class="lead !text-base">찾는 답이 없다면 메신저로 바로 물어보세요.</p>
-      <button type="button" data-contact class="btn-line mt-5">1:1 상담하기</button>
+      <p class="lead !text-base">찾는 답이 없다면 예약 신청의 요청 사항에 적어주세요.</p>
+      <a href="#booking" class="btn-line mt-5">문의 남기기</a>
     </div>
     <div id="faqList" class="border-t border-green"></div>
   </div>
@@ -278,62 +270,31 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
 
 <!-- 8) 푸터 -->
 <footer class="bg-green-deep pb-[calc(110px+env(safe-area-inset-bottom))] pt-12 text-white/80">
-  <div class="wrap grid gap-10 lg:grid-cols-[1fr_auto]">
+  <div class="wrap">
     <div>
-      <p class="font-serif text-2xl font-bold text-white">VIET GOLF</p>
+      <p class="font-serif text-2xl font-bold text-white">vhk GOLF</p>
       <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-5 gap-y-2 text-[15px] [&_dt]:text-white/60">
         <dt>법인명</dt><dd data-co="name"></dd>
         <dt>사업자번호</dt><dd data-co="taxCode"></dd>
-        <dt>주소</dt><dd data-co="address"></dd>
         <dt>운영 시간</dt><dd data-co="hours"></dd>
-        <dt>이메일</dt><dd data-co="email"></dd>
+        <dt>이메일</dt><dd><a data-co="email" class="-my-1 inline-block py-1 underline underline-offset-4"></a></dd>
+        <dt>한국 전화</dt><dd><a data-co="phoneKr" class="-my-1 inline-block py-1 underline underline-offset-4"></a></dd>
+        <dt>베트남 전화</dt><dd><a data-co="phoneVn" class="-my-1 inline-block py-1 underline underline-offset-4"></a></dd>
       </dl>
     </div>
-    <div class="grid content-start gap-2 sm:grid-cols-3 lg:w-64 lg:grid-cols-1">
-      <button type="button" data-kakao class="btn justify-start bg-[#FEE500] text-[#191600] hover:bg-[#F5DC00]"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 vipvip0212</button>
-      <a data-telegram class="btn justify-start bg-[#1C7CB0] text-white hover:bg-[#176A97]" target="_blank" rel="noopener"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-tele"/></svg>텔레그램 @vipvip0212</a>
-      <button type="button" data-zalo class="btn justify-start bg-[#0068FF] text-white hover:bg-[#0058D9]"><span class="font-bold">Zalo</span>상담하기</button>
-    </div>
   </div>
-  <p class="wrap mt-10 text-sm text-white/60">© <span id="year"></span> VIET GOLF. All rights reserved.</p>
+  <p class="wrap mt-10 text-sm text-white/60">© <span id="year"></span> vhk GOLF. All rights reserved.</p>
 </footer>
 
-<!-- 9) 하단 고정 상담 바 (모바일) -->
-<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white px-3 pb-[calc(10px+env(safe-area-inset-bottom))] pt-2.5 lg:hidden" role="group" aria-label="빠른 상담과 예약">
-  <div class="mx-auto grid max-w-lg grid-cols-[1.25fr_1fr_1.05fr] gap-2 text-[15px]">
-    <button type="button" data-kakao class="btn !gap-1.5 whitespace-nowrap bg-[#FEE500] !px-1 text-[#191600]"><svg class="h-5 w-5 shrink-0" aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 상담</button>
-    <a data-telegram class="btn !gap-1.5 whitespace-nowrap border border-[#1C7CB0] !px-1 text-[#176A97]" target="_blank" rel="noopener"><svg class="h-5 w-5 shrink-0" aria-hidden="true"><use href="#i-tele"/></svg>텔레그램</a>
-    <a href="#booking" class="btn-green !px-1">예약 신청</a>
-  </div>
+<!-- 9) 하단 고정 예약 바 (모바일) -->
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white px-3 pb-[calc(10px+env(safe-area-inset-bottom))] pt-2.5 lg:hidden">
+  <a href="#booking" data-book-cta class="btn-gold mx-auto !flex w-full max-w-lg text-[17px]">예약 신청하기</a>
 </div>
 <!-- 데스크톱 플로팅 -->
-<div class="fixed bottom-6 right-6 z-40 hidden gap-2 rounded-lg border border-line bg-white p-2 shadow-lg shadow-green/10 lg:flex">
-  <button type="button" data-kakao class="btn !min-h-[44px] bg-[#FEE500] !px-4 text-[15px] text-[#191600]"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 상담</button>
-  <a data-telegram class="btn !min-h-[44px] border border-[#1C7CB0] !px-4 text-[15px] text-[#176A97]" target="_blank" rel="noopener"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-tele"/></svg>텔레그램</a>
-  <a href="#booking" class="btn-green !min-h-[44px] !px-4 text-[15px]">예약 신청</a>
-</div>
+<a href="#booking" id="floatCta" data-book-cta class="btn-gold fixed bottom-6 right-6 z-40 hidden shadow-lg shadow-green/20 lg:inline-flex">예약 신청하기</a>
 
 <!-- 골프장 상세 -->
 <dialog id="courseDlg" class="sheet" aria-labelledby="cdName"><div id="courseDlgBody"></div></dialog>
-
-<!-- 상담 채널 -->
-<dialog id="contactDlg" class="sheet" aria-labelledby="ctTitle">
-  <div class="p-6">
-    <div class="flex items-start justify-between gap-3"><h2 id="ctTitle" class="font-serif text-2xl font-bold text-green">1:1 상담</h2><button type="button" class="x -mr-2 -mt-1" data-close aria-label="닫기"><svg class="h-6 w-6"><use href="#i-x"/></svg></button></div>
-    <p class="mt-1 text-mute">날짜, 인원, 숙소 위치를 알려주시면 견적이 빨라집니다.</p>
-    <div class="mt-5 rounded-lg bg-[#FFF9C9] p-4">
-      <div class="flex items-center justify-between gap-3">
-        <div><p class="text-sm">카카오톡 ID</p><p class="text-xl font-bold" id="kakaoIdText"></p></div>
-        <button type="button" id="kakaoCopy" class="btn bg-[#FEE500] !px-4 text-[#191600]">ID 복사</button>
-      </div>
-      <p class="mt-3 text-sm leading-relaxed">카카오톡 → 친구 추가 → 카카오톡 ID에 붙여넣고 1:1 채팅을 시작하세요.</p>
-    </div>
-    <div class="mt-3 grid grid-cols-2 gap-2">
-      <a data-telegram target="_blank" rel="noopener" class="btn bg-[#1C7CB0] !px-2 text-white"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-tele"/></svg>텔레그램</a>
-      <button type="button" data-zalo class="btn bg-[#0068FF] text-white">Zalo</button>
-    </div>
-  </div>
-</dialog>
 
 <!-- 예약 접수 완료 -->
 <dialog id="doneDlg" class="sheet" aria-labelledby="dnTitle">
@@ -345,104 +306,81 @@ select.field { padding-right: 44px; background: #fff url("data:image/svg+xml,%3C
     <p class="mt-1 text-mute">예약번호 <strong id="dnCode" class="num text-ink"></strong></p>
     <dl id="dnRows" class="mt-4 divide-y divide-line border-y border-line text-[15px]"></dl>
 
-    <div id="dnSend" class="mt-5 rounded-lg bg-gold-soft p-4">
-      <p class="font-bold">신청 내용을 상담원에게 보내주세요</p>
-      <p class="mt-1 text-[15px] leading-relaxed">메신저로 받은 순서대로 티타임을 확인해 드립니다.</p>
-      <div class="mt-3 grid gap-2 sm:grid-cols-2">
-        <button type="button" id="dnKakao" class="btn bg-[#FEE500] !px-3 text-[15px] text-[#191600]">내용 복사 후 카카오톡</button>
-        <a id="dnTele" target="_blank" rel="noopener" class="btn bg-[#1C7CB0] !px-3 text-[15px] text-white">텔레그램으로 보내기</a>
-      </div>
-    </div>
-
-    <p id="dnPayMsg" class="mt-5 leading-relaxed"></p>
-    <details id="dnBank" class="mt-3 rounded-lg border border-line">
-      <summary class="cursor-pointer px-4 py-3.5 font-bold text-green">VietQR·계좌 정보</summary>
-      <div class="border-t border-line p-4" id="dnBankBody"></div>
-    </details>
+    <p id="dnPreview" hidden class="mt-5 rounded-lg bg-gold-soft p-4 text-[15px] leading-relaxed"><strong>아직 전달되지 않았습니다.</strong> 온라인 예약 접수를 준비하고 있어, 이 화면은 미리보기로만 보입니다.</p>
+    <p class="mt-5 leading-relaxed">담당자가 티타임과 견적을 확인한 뒤 남겨주신 연락처로 안내해 드립니다. 결제 방법은 그때 상담하면서 정하시면 됩니다.</p>
     <p class="mt-5 text-sm leading-relaxed text-mute"><strong class="text-ink" data-co="name"></strong><br>베트남 정식 법인이 직접 예약과 정산을 진행하며, VAT 세금계산서를 발행해 드립니다.</p>
     <button type="button" class="btn-green mt-5 w-full" data-close>확인</button>
   </div>
 </dialog>
-
-<div id="toast" popover="manual" role="status" class="rounded-md bg-ink px-5 py-3 text-[15px] font-medium text-white"></div>
 
 <script>
 /* =====================================================================
    운영 설정: 오픈 전에 이 부분만 실제 정보로 바꾸세요.
    ===================================================================== */
 const CONFIG = {
-  // 예약 접수 주소(Google Apps Script, Formspree 등). 비워두면 서버로 전송되지 않고
-  // 고객이 메신저로 신청 내용을 직접 보내는 방식으로 동작합니다.
-  bookingEndpoint: '',
+  // 예약 접수 주소: 구글 시트 'vhk GOLF 예약'에 연결된 웹 앱입니다(코드는 예약접수.gs).
+  // 신청이 들어오면 시트에 한 줄이 추가되고 알림 메일이 갑니다. 비워두면 신청 내용이 아무 데도
+  // 전달되지 않으므로, 완료 화면에 '접수되었습니다' 대신 '미리보기'라고 표시합니다.
+  bookingEndpoint: 'https://script.google.com/macros/s/AKfycby4Ih36RMNHloSOQohxdOJt7fN3wVcSA_ZJI4wZcACTqSdVfC4_rnaR0yZJjjPSoHfEeA/exec',
 
-  kakaoId: 'vipvip0212',
-  kakaoUrl: '',            // 오픈채팅/카카오톡 채널 주소가 있으면 입력 (버튼이 바로 연결됨)
-  telegramId: 'vipvip0212',
-  zaloPhone: '',           // 예: '84901234567'
+  // 가격표 구글 시트의 공유 링크. 넣으면 사이트가 열릴 때마다 시트의 가격을 읽어옵니다.
+  // 비워두면 아래 COURSES, PACKAGES에 적힌 가격을 사용합니다.
+  priceSheetUrl: '',
 
   company: {
-    name: '[베트남 법인명 입력]',
-    taxCode: '[법인 사업자번호(MST) 입력]',
-    address: '[상세 주소 입력], 베트남 호치민시',
-    hours: '메신저 상담 24시간 · 사무실 평일 09:00~18:00',
-    email: '[이메일 입력]'
+    name: 'vhk',
+    taxCode: '0319586815',
+    hours: '한국어 상담 24시간',
+    email: 'sunmin0121@gmail.com',
+    phoneKr: '010-8903-3675',   // 한국 번호
+    phoneVn: '081-885-7477'     // 베트남 번호
   },
-
-  // ready를 true로 바꾸면 '예시 계좌' 경고가 사라집니다. bankCode는 vietqr.io 은행 코드입니다.
-  accounts: [
-    { label: '베트남 계좌 (VND)', bank: '[은행명 입력]', bankCode: '', number: '0000000000', holder: '[예금주 입력]', vietqr: true,  ready: false },
-    { label: '한국 계좌 (KRW)',   bank: '[은행명 입력]', bankCode: '', number: '000-0000-0000', holder: '[예금주 입력]', vietqr: false, ready: false }
-  ],
 
   krwPerVnd: 0.0515        // 100동 = 5.15원
 };
 
 const img = (id, w = 800, h = 520) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=70`;
 
-// 요금: 1인 예상가(VND, 그린피+캐디피+카트비) / car: 7인승 왕복 기준 차량비
+// min: 타오디엔(2군)에서 차로 걸리는 예상 시간(분). 가까운 순서로 자동 정렬됩니다.
+// wd 주중, we 주말: 1인 요금(VND, 그린피+캐디피+카트비) / car: 왕복 차량비 [7인승, 16인승, 29인승]
+// priceSheetUrl을 넣으면 요금과 차량비는 시트의 값으로 바뀝니다.
 const COURSES = [
-  { id: 'tsn', name: '탄손녓 골프장', en: 'Tan Son Nhat', area: 'city', loc: '호치민 시내, 공항 인접', holes: 36, d1: 25, pmh: 40, wd: 3400000, we: 4600000, car: 1300000,
-    photo: '1535131749006-b7f58c99034b', desc: '시내에서 가장 가까워 도착일이나 출국일 라운딩에 좋습니다. 이동 시간을 아끼고 싶은 출장 일정에 추천합니다.' },
-  { id: 'vgcc', name: '베트남 골프 & CC', en: 'Vietnam Golf & Country Club', area: 'city', loc: '투득', holes: 36, d1: 35, pmh: 40, wd: 2900000, we: 4300000, car: 1400000,
-    photo: '1587174486073-ae5e5cff23aa', desc: '투득에 자리한 36홀 골프장입니다. 1군과 푸미흥 어디서든 이동이 무난해 숙소가 나뉜 일행에게 알맞습니다.' },
-  { id: 'songbe', name: '송베 골프 리조트', en: 'Song Be', area: 'binhduong', loc: '빈즈엉 투언안', holes: 27, d1: 40, pmh: 55, wd: 2400000, we: 3700000, car: 1500000,
-    photo: '1611374243147-44a702c2d44c', desc: '나무가 우거진 27홀 코스입니다. 비교적 부담 없는 요금으로 편안하게 치고 싶은 분께 추천합니다.' },
-  { id: 'twin', name: '트윈도브스', en: 'Twin Doves', area: 'binhduong', loc: '빈즈엉 투저우못', holes: 27, d1: 55, pmh: 70, wd: 2700000, we: 4200000, car: 1700000,
-    photo: '1538648759472-7251f7cb2c2f', desc: '세 개의 9홀 코스를 조합해 도는 27홀 골프장입니다. 코스 관리와 클럽하우스를 중요하게 보는 분께 추천합니다.' },
-  { id: 'jeongsan', name: '정산 CC', en: 'Jeongsan', area: 'dongnai', loc: '동나이 년짝', holes: 18, d1: 60, pmh: 50, wd: 2500000, we: 3900000, car: 1800000,
-    photo: '1592919505780-303950717480', desc: '한국계 기업이 운영하는 18홀 골프장입니다. 푸미흥에서 출발하면 이동이 더 수월합니다.' },
-  { id: 'longthanh', name: '롱탄 골프장', en: 'Long Thanh', area: 'dongnai', loc: '동나이 비엔호아', holes: 36, d1: 60, pmh: 55, wd: 2600000, we: 4000000, car: 1800000,
-    photo: '1500932334442-8761ee4810a7', desc: '넓은 부지에 조성된 36홀 골프장입니다. 연이틀 다른 코스를 돌고 싶은 일정에도 어울립니다.' }
+  { id: 'tsn', name: '탄손녓 골프장', en: 'Tan Son Nhat', area: 'city', loc: '호치민 시내, 공항 인접', holes: 18, min: 35, wd: 3400000, we: 4600000, car: [1300000, 1700000, 2600000],
+    photo: '1535131749006-b7f58c99034b', desc: '공항 바로 옆이라 도착일이나 출국일 라운딩에 좋습니다. 시내 일정과 함께 잡기에도 편합니다.' },
+  { id: 'vgcc', name: '베트남 골프 & CC', en: 'Vietnam Golf & Country Club', area: 'city', loc: '투득', holes: 18, min: 30, wd: 2900000, we: 4300000, car: [1400000, 1800000, 2800000],
+    photo: '1587174486073-ae5e5cff23aa', desc: '타오디엔에서 가장 가까운 골프장입니다. 이동 시간을 아끼고 싶은 출장 일정에 추천합니다.' },
+  { id: 'songbe', name: '송베 골프 리조트', en: 'Song Be', area: 'binhduong', loc: '빈즈엉 투언안', holes: 18, min: 40, wd: 2400000, we: 3700000, car: [1500000, 2000000, 3000000],
+    photo: '1611374243147-44a702c2d44c', desc: '나무가 우거진 코스입니다. 비교적 부담 없는 요금으로 편안하게 치고 싶은 분께 추천합니다.' },
+  { id: 'twin', name: '트윈도브스', en: 'Twin Doves', area: 'binhduong', loc: '빈즈엉 투저우못', holes: 18, min: 55, wd: 2700000, we: 4200000, car: [1700000, 2200000, 3400000],
+    photo: '1538648759472-7251f7cb2c2f', desc: '코스 관리와 클럽하우스를 중요하게 보는 분께 추천하는 골프장입니다.' },
+  { id: 'jeongsan', name: '정산 CC', en: 'Jeongsan', area: 'dongnai', loc: '동나이 년짝', holes: 18, min: 40, wd: 2500000, we: 3900000, car: [1800000, 2300000, 3600000],
+    photo: '1592919505780-303950717480', desc: '한국계 기업이 운영하는 18홀 골프장입니다. 고속도로와 3번 순환도로를 이용해 타오디엔에서 이동하기 수월합니다.' },
+  { id: 'longthanh', name: '롱탄 골프장', en: 'Long Thanh', area: 'dongnai', loc: '동나이 비엔호아', holes: 18, min: 50, wd: 2600000, we: 4000000, car: [1800000, 2300000, 3600000],
+    photo: '1500932334442-8761ee4810a7', desc: '넓은 부지에 조성되어 탁 트인 분위기에서 라운딩하기 좋습니다.' }
 ];
 
 const PACKAGES = [
-  { id: 'day', tab: ['당일 라운딩', '+차량'], name: '당일 라운딩+차량', price: 3300000, unit: '1인, 주중 4인 기준', photo: '1593111774240-d529f12cf4bb',
+  { id: 'day', tab: ['당일 라운딩', '+차량'], name: '당일 라운딩+차량', wd: 3300000, we: null, unit: '1인, 주중 4인 기준', photo: '1593111774240-d529f12cf4bb',
     desc: '숙소 앞에서 출발해 18홀을 돌고 돌아오는 하루 일정입니다. 출장 중 하루가 비었을 때 잘 맞는 구성입니다.',
     inc: ['그린피 (18홀)', '캐디피', '카트비', '전용 차량·기사 (숙소 왕복)', '티타임 예약과 한국어 상담'],
     exc: ['캐디 팁', '식사와 음료', '렌탈클럽', '주말·공휴일 추가 요금'] },
-  { id: 'full', tab: ['3박 5일', '풀패키지'], name: '3박 5일 풀패키지', price: 17900000, unit: '1인, 4인·2인 1실 기준', photo: '1583417319070-4a69db38a482',
-    desc: '공항 도착부터 출국까지, 54홀 라운딩과 숙소와 차량을 한 번에 준비합니다. 골프장 조합은 취향에 맞게 바꿀 수 있습니다.',
-    inc: ['그린피 (18홀 3회)', '캐디피', '카트비', '전용 차량·기사 (전 일정)', '4성급 호텔 3박 (조식 포함)', '공항 픽업·샌딩'],
-    exc: ['항공권', '캐디 팁', '중식·석식', '여행자 보험', '주말·공휴일 추가 요금'] },
-  { id: 'vip', tab: ['비즈니스', 'VIP 맞춤'], name: '비즈니스 VIP 맞춤 투어', price: 0, unit: '일정과 인원 확인 후 견적', photo: '1566073771259-6a8506099945',
-    desc: '거래처 접대, 임원 출장, 법인 행사에 맞춰 골프장과 식사, 숙소를 설계합니다. 법인 정산과 세금계산서까지 한 번에 처리합니다.',
+  { id: 'full', tab: ['3박 5일', '골프 패키지'], name: '3박 5일 골프 패키지', wd: null, we: null, unit: '1인, 4인 기준', photo: '1583417319070-4a69db38a482',
+    desc: '공항 도착부터 출국까지, 54홀 라운딩과 전용 차량을 한 번에 준비합니다. 골프장 조합은 취향에 맞게 바꿀 수 있습니다.',
+    inc: ['그린피 (18홀 3회)', '캐디피', '카트비', '전용 차량·기사 (전 일정)', '공항 픽업·샌딩'],
+    exc: ['항공권', '숙소·식사', '캐디 팁', '여행자 보험', '주말·공휴일 추가 요금'] },
+  { id: 'vip', tab: ['비즈니스', 'VIP 맞춤'], name: '비즈니스 VIP 맞춤 투어', wd: null, we: null, quote: true, unit: '일정과 인원 확인 후 견적', photo: '1562204320-31975a5e09ce',
+    desc: '거래처 접대, 임원 출장, 법인 행사에 맞춰 골프장과 차량, 일정을 맞춤으로 준비합니다. 법인 정산과 세금계산서까지 한 번에 처리합니다.',
     inc: ['그린피', '캐디피', '카트비', '전용 고급 차량·기사', '일정 전담 한국어 매니저', '법인 정산·세금계산서'],
-    exc: ['항공권', '캐디 팁', '숙소·식사 (견적에 추가 가능)', '여행자 보험'] }
+    exc: ['항공권', '숙소·식사', '캐디 팁', '여행자 보험'] }
 ];
 
-const PAYMENTS = [
-  { id: 'bank', name: 'VietQR / 베트남 법인 계좌이체', desc: '티타임 확정 후 QR 또는 계좌로 입금',
-    msg: '담당자에게 티타임 확정 안내를 받은 뒤, 아래 계좌로 입금해 주세요. 입금 메모에는 예약번호를 적어주시면 됩니다.' },
-  { id: 'onsite', name: '현장 결제', desc: '라운딩 당일 현장에서 결제',
-    msg: '라운딩 당일 현장에서 결제하시면 됩니다. 성수기에는 예약금이 필요할 수 있으며, 이 경우 확정할 때 안내해 드립니다.' },
-  { id: 'consult', name: '상담 후 결제', desc: '견적을 확인한 다음 결제 방법 결정',
-    msg: '담당자가 최종 견적과 결제 방법을 상담해 드립니다. 확인하신 뒤 결정하셔도 됩니다.' }
-];
+// 결제 방식은 '상담 후 결제' 하나만 받습니다. 예약 폼, 완료 화면, 예약 시트에 이 이름이 쓰입니다.
+const PAYMENT = { name: '상담 후 결제', desc: '견적을 확인하신 뒤 담당자와 결제 방법을 정합니다.' };
 
 // 실제 고객 후기로 교체한 뒤 sample: true를 지우면 '작성 예시' 표시가 사라집니다.
 const REVIEWS = [
   { sample: true, title: '당일 라운딩 후기', text: '실제 후기가 들어갈 자리입니다. 부킹 응답 속도, 차량 도착 시간, 캐디 배정에 대한 의견을 2~3문장으로 담아주세요.', who: '고객명 · 이용 월 · 인원' },
-  { sample: true, title: '3박 5일 패키지 후기', text: '실제 후기가 들어갈 자리입니다. 골프장 조합, 숙소 위치, 전체 일정이 어땠는지 보여주는 내용이 좋습니다.', who: '고객명 · 이용 월 · 인원' },
+  { sample: true, title: '3박 5일 패키지 후기', text: '실제 후기가 들어갈 자리입니다. 골프장 조합, 차량 이동, 전체 일정이 어땠는지 보여주는 내용이 좋습니다.', who: '고객명 · 이용 월 · 인원' },
   { sample: true, title: '비즈니스 투어 후기', text: '실제 후기가 들어갈 자리입니다. 접대 일정 진행과 세금계산서 처리에 대한 의견이 출장 고객에게 도움이 됩니다.', who: '회사 업종 · 이용 월 · 인원' }
 ];
 
@@ -454,9 +392,12 @@ const FAQS = [
 ];
 
 /* ===================== 공통 ===================== */
+let priceState = 'ready'; // ready | loading | failed
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const vnd = n => n.toLocaleString('ko-KR') + '동';
+const priceText = n => n ? vnd(n) : priceState === 'loading' ? '불러오는 중…' : '가격 문의';
+const krwText = n => n ? krw(n) : '';
 const krw = n => '약 ' + (Math.round(n * CONFIG.krwPerVnd / 1000) * 1000).toLocaleString('ko-KR') + '원';
 const icon = (n, c) => `<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const row = (k, v) => { // 사용자 입력이 들어갈 수 있으므로 textContent 사용
@@ -466,51 +407,19 @@ const row = (k, v) => { // 사용자 입력이 들어갈 수 있으므로 textCo
   d.append(t, v2); return d;
 };
 
-let toastTimer;
-function toast(msg) {
-  const t = $('#toast'); t.textContent = msg;
-  if (t.showPopover) { if (t.matches(':popover-open')) t.hidePopover(); t.showPopover(); }
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.hidePopover && t.matches(':popover-open') && t.hidePopover(), 2600);
-}
-
-async function copyText(text) {
-  try { await navigator.clipboard.writeText(text); return true; } catch (e) { /* 아래 방식으로 재시도 */ }
-  const ta = document.createElement('textarea');
-  ta.value = text; ta.style.cssText = 'position:fixed;top:0;opacity:0';
-  ($('dialog[open]') || document.body).append(ta); ta.select();
-  let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-  ta.remove(); return ok;
-}
-async function copyAndTell(text, label) {
-  const ok = await copyText(text);
-  toast(ok ? `${label} 복사했습니다.` : '복사하지 못했습니다. 길게 눌러 직접 복사해 주세요.');
-  return ok;
-}
-
 const openDlg = d => { if (!d.open) d.showModal(); d.scrollTop = 0; };
 $$('dialog').forEach(d => d.addEventListener('click', e => {
   if (e.target === d || e.target.closest('[data-close]')) d.close();
 }));
 
-/* ===================== 회사 정보, 상담 채널 ===================== */
+/* ===================== 회사 정보 ===================== */
 $$('[data-co]').forEach(el => el.textContent = CONFIG.company[el.dataset.co]);
-$$('[data-rate]').forEach(el => el.textContent = `100동 = ${(CONFIG.krwPerVnd * 100).toFixed(2)}원`);
+$('a[data-co="email"]').href = 'mailto:' + CONFIG.company.email;
+// 어느 나라에서 눌러도 연결되도록 국가번호를 붙임
+const telHref = (num, country) => `tel:+${country}${num.replace(/\D/g, '').replace(/^0/, '')}`;
+$('a[data-co="phoneKr"]').href = telHref(CONFIG.company.phoneKr, 82);
+$('a[data-co="phoneVn"]').href = telHref(CONFIG.company.phoneVn, 84);
 $('#year').textContent = new Date().getFullYear();
-$('#kakaoIdText').textContent = CONFIG.kakaoId;
-
-const teleUrl = text => `https://t.me/${CONFIG.telegramId}` + (text ? `?text=${encodeURIComponent(text)}` : '');
-$$('[data-telegram]').forEach(a => a.href = teleUrl());
-$$('[data-contact]').forEach(b => b.addEventListener('click', () => openDlg($('#contactDlg'))));
-$('#kakaoCopy').addEventListener('click', () => copyAndTell(CONFIG.kakaoId, '카카오톡 ID를'));
-$$('[data-kakao]').forEach(b => b.addEventListener('click', () => {
-  if (CONFIG.kakaoUrl) return window.open(CONFIG.kakaoUrl, '_blank', 'noopener');
-  openDlg($('#contactDlg')); copyAndTell(CONFIG.kakaoId, '카카오톡 ID를');
-}));
-$$('[data-zalo]').forEach(b => b.addEventListener('click', () => {
-  if (CONFIG.zaloPhone) return window.open(`https://zalo.me/${CONFIG.zaloPhone}`, '_blank', 'noopener');
-  openDlg($('#contactDlg')); toast('Zalo는 준비 중입니다. 카카오톡이나 텔레그램으로 문의해 주세요.');
-}));
 
 /* ===================== 모바일 메뉴 ===================== */
 const menuBtn = $('#menuBtn'), mobileNav = $('#mobileNav');
@@ -522,21 +431,21 @@ menuBtn.addEventListener('click', () => setMenu(mobileNav.hidden));
 mobileNav.addEventListener('click', e => e.target.closest('a') && setMenu(false));
 
 /* ===================== 골프장 ===================== */
-let area = 'all', origin = 'd1';
+let area = 'all';
 function renderCourses() {
-  const list = COURSES.filter(c => area === 'all' || c.area === area).sort((a, b) => a[origin] - b[origin]);
+  const list = COURSES.filter(c => !c.hidden && (area === 'all' || c.area === area)).sort((a, b) => a.min - b.min);
   const cell = (label, value, on) => `<div class="px-2 py-3 text-center ${on ? 'bg-gold-soft' : ''}"><dt class="text-[13px] ${on ? 'text-gold-dark' : 'text-mute'}">${label}</dt><dd class="num mt-0.5 font-bold">${value}</dd></div>`;
   $('#courseGrid').innerHTML = list.map(c => `
     <article class="flex flex-col overflow-hidden rounded-xl border border-line bg-white">
       <img loading="lazy" class="aspect-[16/10] w-full object-cover" src="${img(c.photo)}" alt="">
       <div class="px-5 pb-4 pt-5"><h3 class="text-xl font-bold text-green">${c.name}</h3><p class="mt-1 text-[15px] text-mute">${c.loc}</p></div>
-      <dl class="grid grid-cols-3 divide-x divide-line border-y border-line">
-        ${cell('코스', c.holes + '홀')}${cell('1군에서', c.d1 + '분', origin === 'd1')}${cell('푸미흥에서', c.pmh + '분', origin === 'pmh')}
+      <dl class="grid grid-cols-2 divide-x divide-line border-y border-line">
+        ${cell('코스', c.holes + '홀')}${cell('타오디엔(2군)에서', '약 ' + c.min + '분', true)}
       </dl>
       <div class="mt-auto p-5">
         <p class="text-sm text-mute">1인 예상 비용 (주중)</p>
-        <p class="num mt-1 text-xl font-bold">${vnd(c.wd)}</p>
-        <p class="num text-[15px] text-mute">${krw(c.wd)}</p>
+        <p class="num mt-1 text-xl font-bold">${priceText(c.wd)}</p>
+        <p class="num text-[15px] text-mute">${krwText(c.wd)}</p>
         <button type="button" class="btn-green mt-4 w-full" data-course="${c.id}" aria-label="${c.name} 상세보기 및 예약">상세보기 및 예약</button>
       </div>
     </article>`).join('');
@@ -547,14 +456,10 @@ $('#courseFilters').addEventListener('click', e => {
   const b = e.target.closest('[data-area]'); if (!b) return;
   area = b.dataset.area; pick(e.currentTarget, b); renderCourses();
 });
-$('#originToggle').addEventListener('click', e => {
-  const b = e.target.closest('[data-origin]'); if (!b) return;
-  origin = b.dataset.origin; pick(e.currentTarget, b); renderCourses();
-});
 $('#courseGrid').addEventListener('click', e => {
   const b = e.target.closest('[data-course]'); if (!b) return;
   const c = COURSES.find(x => x.id === b.dataset.course);
-  const price = (label, n) => `<div class="p-4"><dt class="text-sm text-mute">${label}</dt><dd class="num mt-1 text-lg font-bold">${vnd(n)}</dd><dd class="num text-sm text-mute">${krw(n)}</dd></div>`;
+  const price = (label, n) => `<div class="p-4"><dt class="text-sm text-mute">${label}</dt><dd class="num mt-1 text-lg font-bold">${priceText(n)}</dd><dd class="num text-sm text-mute">${krwText(n)}</dd></div>`;
   $('#courseDlgBody').innerHTML = `
     <div class="relative"><img class="aspect-[16/9] w-full object-cover" src="${img(c.photo)}" alt="">
       <button type="button" class="x absolute right-3 top-3 bg-white" data-close aria-label="닫기">${icon('x', 'h-6 w-6')}</button></div>
@@ -563,7 +468,7 @@ $('#courseGrid').addEventListener('click', e => {
       <p class="mt-1 text-[15px] text-mute">${c.en} · ${c.loc} · ${c.holes}홀</p>
       <p class="mt-4 leading-relaxed">${c.desc}</p>
       <dl class="mt-5 grid grid-cols-2 divide-x divide-line rounded-lg border border-line">${price('주중 1인', c.wd)}${price('주말 1인', c.we)}</dl>
-      <p class="mt-3 text-[15px] leading-relaxed text-mute">1군에서 약 ${c.d1}분, 푸미흥에서 약 ${c.pmh}분. 그린피·캐디피·카트비 포함, 캐디 팁과 식사는 별도입니다.</p>
+      <p class="mt-3 text-[15px] leading-relaxed text-mute">타오디엔(2군)에서 차로 약 ${c.min}분. 그린피·캐디피·카트비 포함, 캐디 팁과 식사는 별도입니다.</p>
       <button type="button" id="cdBook" class="btn-gold mt-6 !min-h-[54px] w-full text-[17px]">이 골프장으로 예약하기</button>
     </div>`;
   $('#cdBook').onclick = () => { $('#courseDlg').close(); setPackage(null); $('#fCourse').value = c.id; updateEstimate(); goBooking(); };
@@ -572,9 +477,17 @@ $('#courseGrid').addEventListener('click', e => {
 
 /* ===================== 패키지 탭 ===================== */
 const tabs = $('#pkgTabs'), panel = $('#pkgPanel');
-tabs.innerHTML = PACKAGES.map(p => `<button type="button" role="tab" id="tab-${p.id}" data-pkg="${p.id}" aria-controls="pkgPanel" class="-mb-px border-b-[3px] border-transparent px-1 py-3 text-[15px] font-semibold leading-snug text-white/70 hover:text-white aria-selected:border-gold aria-selected:text-white md:text-lg"><span class="block sm:inline">${p.tab[0]}</span> <span class="block sm:inline">${p.tab[1]}</span></button>`).join('');
+const shownPackages = () => PACKAGES.filter(p => !p.hidden);
+let pkgShown = 'day';
+function renderTabs() {
+  const list = shownPackages();
+  $('#packages').hidden = !list.length; if (!list.length) return;
+  tabs.style.gridTemplateColumns = `repeat(${list.length}, minmax(0, 1fr))`;
+  tabs.innerHTML = list.map(p => `<button type="button" role="tab" id="tab-${p.id}" data-pkg="${p.id}" aria-controls="pkgPanel" class="-mb-px border-b-[3px] border-transparent px-1 py-3 text-[15px] font-semibold leading-snug text-white/70 hover:text-white aria-selected:border-gold aria-selected:text-white md:text-lg"><span class="block sm:inline">${p.tab[0]}</span> <span class="block sm:inline">${p.tab[1]}</span></button>`).join('');
+  showPackage((list.find(p => p.id === pkgShown) || list[0]).id);
+}
 function showPackage(id, focus) {
-  const p = PACKAGES.find(x => x.id === id);
+  const p = PACKAGES.find(x => x.id === id); pkgShown = id;
   $$('[role=tab]', tabs).forEach(t => { const on = t.dataset.pkg === id; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
   panel.setAttribute('aria-labelledby', 'tab-' + id);
   const li = (arr, ok) => arr.map(t => `<li class="flex gap-2.5 py-1.5">${icon(ok ? 'check' : 'minus', `mt-0.5 h-5 w-5 shrink-0 ${ok ? 'text-green' : 'text-mute'}`)}<span>${t}</span></li>`).join('');
@@ -588,16 +501,16 @@ function showPackage(id, focus) {
           <div class="border-t border-line bg-paper p-5 sm:border-l sm:border-t-0"><h4 class="mb-2 font-bold">불포함 사항</h4><ul class="text-[15px] text-mute">${li(p.exc, false)}</ul></div>
         </div>
         <div class="mt-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div><p class="text-sm text-mute">${p.unit}</p><p class="num text-2xl font-bold">${p.price ? vnd(p.price) + '부터' : '맞춤 견적'}</p>${p.price ? `<p class="num text-[15px] text-mute">${krw(p.price)}부터</p>` : ''}</div>
-          <button type="button" class="btn-gold !min-h-[54px] px-7 text-[17px]" data-book="${p.id}">${p.price ? '이 패키지로 예약' : '맞춤 견적 신청'}</button>
+          <div><p class="text-sm text-mute">${p.unit}</p><p class="num text-2xl font-bold">${p.wd ? vnd(p.wd) + '부터' : p.quote ? '맞춤 견적' : priceText(null)}</p>${p.wd ? `<p class="num text-[15px] text-mute">${krw(p.wd)}부터</p>` : ''}</div>
+          <button type="button" class="btn-gold !min-h-[54px] px-7 text-[17px]" data-book="${p.id}">${p.quote && !p.wd ? '맞춤 견적 신청' : '이 패키지로 예약'}</button>
         </div>
       </div></div>`;
 }
 tabs.addEventListener('click', e => { const b = e.target.closest('[data-pkg]'); if (b) showPackage(b.dataset.pkg); });
 tabs.addEventListener('keydown', e => {
   const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!step) return;
-  const i = PACKAGES.findIndex(p => p.id === e.target.dataset.pkg);
-  showPackage(PACKAGES[(i + step + PACKAGES.length) % PACKAGES.length].id, true);
+  const list = shownPackages(), i = list.findIndex(p => p.id === e.target.dataset.pkg);
+  showPackage(list[(i + step + list.length) % list.length].id, true);
 });
 panel.addEventListener('click', e => { const b = e.target.closest('[data-book]'); if (b) { setPackage(b.dataset.book); goBooking(); } });
 
@@ -619,16 +532,19 @@ $('#faqList').addEventListener('click', e => {
 /* ===================== 예약 폼 ===================== */
 const form = $('#bookingForm');
 let people = 4, pkg = null;
-$('#fCourse').insertAdjacentHTML('beforeend', COURSES.map(c => `<option value="${c.id}">${c.name} (${c.holes}홀)</option>`).join(''));
-$('#payOptions').innerHTML = PAYMENTS.map((p, i) => `<label class="flex cursor-pointer items-center gap-3 rounded-md border border-[#C3CBC7] px-4 py-3.5 has-[:checked]:border-green has-[:checked]:bg-green-soft">
-  <input type="radio" name="pay" value="${p.id}" ${i ? '' : 'checked'} class="h-5 w-5 shrink-0 accent-green"><span><span class="block font-semibold">${p.name}</span><span class="block text-sm text-mute">${p.desc}</span></span></label>`).join('');
+function renderCourseOptions() {
+  const el = $('#fCourse'), keep = el.value;
+  el.innerHTML = '<option value="">추천받고 싶어요</option>' + COURSES.filter(c => !c.hidden).map(c => `<option value="${c.id}">${c.name} (${c.holes}홀)</option>`).join('');
+  el.value = keep; if (el.selectedIndex < 0) el.value = '';
+}
+$('#payName').textContent = PAYMENT.name; $('#payDesc').textContent = PAYMENT.desc;
 
 const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 $('#fDate').min = iso(new Date());
 const parseDate = v => { const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d); };
 const dateLabel = v => { const d = parseDate(v); return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 (${'일월화수목금토'[d.getDay()]})`; };
 const isWeekend = v => !!v && [0, 6].includes(parseDate(v).getDay());
-const vehicle = n => n <= 3 ? { name: '7인승 SUV', k: 1 } : n <= 8 ? { name: '16인승 밴', k: 1.3 } : { name: '29인승 버스', k: 2 };
+const vehicle = n => n <= 3 ? { name: '7인승 SUV', i: 0 } : n <= 8 ? { name: '16인승 밴', i: 1 } : { name: '29인승 버스', i: 2 };
 
 function setPackage(id) {
   pkg = PACKAGES.find(p => p.id === id) || null;
@@ -643,13 +559,15 @@ function estimate() {
   const rows = []; let total = null, note;
   if (pkg) {
     rows.push(['패키지', pkg.name], ['인원', people + '명']);
-    if (pkg.price) { rows.push(['1인 요금', vnd(pkg.price)]); total = pkg.price * people; }
-    note = pkg.price ? '패키지 최저가 기준입니다. 인원, 주말 여부, 골프장에 따라 달라질 수 있습니다.' : '일정과 요청 사항을 확인한 뒤 맞춤 견적을 보내드립니다.';
+    const we = isWeekend(date) && pkg.we, fee = we ? pkg.we : pkg.wd;
+    if (fee) { rows.push([we ? '1인 요금 (주말)' : '1인 요금', vnd(fee)]); total = fee * people; }
+    note = fee ? '패키지 최저가 기준입니다. 인원, 주말 여부, 골프장에 따라 달라질 수 있습니다.' : '일정과 요청 사항을 확인한 뒤 맞춤 견적을 보내드립니다.';
   } else if (c) {
     const we = isWeekend(date), fee = we ? c.we : c.wd, v = vehicle(people);
-    rows.push([c.name, we ? '주말 요금' : '주중 요금'], [`${vnd(fee)} × ${people}명`, vnd(fee * people)]);
-    total = fee * people;
-    if (car) { const f = Math.round(c.car * v.k / 100000) * 100000; rows.push([`${v.name} 왕복`, vnd(f)]); total += f; }
+    const carFee = car ? c.car[v.i] : 0;
+    rows.push([c.name, we ? '주말 요금' : '주중 요금'], fee ? [`${vnd(fee)} × ${people}명`, vnd(fee * people)] : [`${people}명`, priceText(null)]);
+    if (car) rows.push([`${v.name} 왕복`, priceText(carFee)]);
+    if (fee && (!car || carFee)) total = fee * people + carFee; // 하나라도 모르면 합계를 내지 않음
     note = (date ? '' : '날짜를 고르면 주말 요금이 반영됩니다. ') + '캐디 팁과 식사는 별도이며, 최종 금액은 티타임 확정 시 안내합니다.';
   } else {
     rows.push(['골프장', '추천 요청'], ['인원', people + '명'], ['차량', car ? vehicle(people).name : '필요 없음']);
@@ -674,9 +592,42 @@ form.addEventListener('change', updateEstimate);
 $('#pkgClear').addEventListener('click', () => setPackage(null));
 $('#carCta').addEventListener('click', () => { form.car.value = 'yes'; updateEstimate(); goBooking(); });
 
+// 연락처 자동 하이픈: 010-0000-0000(한국), 0901-234-567(베트남)
+// +82 10…은 010…으로 바꾸고, 그 밖의 국제번호(+84 등)는 입력한 그대로 둠
+function formatPhone(v) {
+  v = v.normalize('NFKC').replace(/[^\d+\s()-]/g, '');
+  let d = v.replace(/\D/g, '');
+  const intl = v.trimStart().startsWith('+') || d.startsWith('00');
+  const kr = d.match(/^(?:00)?820?(10\d*)$/);
+  if (kr && (intl || d.length >= 12)) d = '0' + kr[1];
+  else if (intl || !d.startsWith('0')) return v;
+  d = d.slice(0, 11);
+  const first = d.startsWith('01') || d.length > 10 ? 3 : 4;
+  return [d.slice(0, first), d.slice(first, 7), d.slice(7)].filter(Boolean).join('-');
+}
+function tidyPhone(e) {
+  if (e.isComposing) return;
+  const el = $('#fPhone'), old = el.value, next = formatPhone(old), caret = el.selectionStart;
+  if (next === old) return;
+  el.value = next;
+  // 중간을 고칠 때 커서가 끝으로 튀지 않도록, 커서 앞의 숫자 개수를 기준으로 위치를 되돌림
+  let pos = next.length;
+  if (caret < old.length) {
+    let left = old.slice(0, caret).replace(/\D/g, '').length;
+    for (pos = 0; left > 0 && pos < next.length; pos++) if (/\d/.test(next[pos])) left--;
+  }
+  el.setSelectionRange(pos, pos);
+}
+$('#fPhone').addEventListener('input', tidyPhone);
+$('#fPhone').addEventListener('compositionend', tidyPhone);
+
 const RULES = {
   Name:  v => v.trim().length >= 2 ? '' : '이름을 두 글자 이상 입력해 주세요.',
-  Phone: v => /^[\d\s()+.-]+$/.test(v.trim()) && v.replace(/\D/g, '').length >= 9 && v.replace(/\D/g, '').length <= 15 ? '' : '연락 가능한 전화번호를 입력해 주세요.',
+  Phone: v => {
+    const d = v.replace(/\D/g, '');
+    if (d.startsWith('010') && d.length !== 11) return '휴대폰 번호 11자리를 모두 입력해 주세요.';
+    return /^[\d\s()+.-]+$/.test(v.trim()) && d.length >= 9 && d.length <= 15 ? '' : '연락 가능한 전화번호를 입력해 주세요.';
+  },
   Date:  v => !v ? '라운딩 날짜를 선택해 주세요.' : v < iso(new Date()) ? '오늘 이후 날짜를 선택해 주세요.' : ''
 };
 function check(k) {
@@ -685,73 +636,120 @@ function check(k) {
 }
 Object.keys(RULES).forEach(k => $('#f' + k).addEventListener('input', () => $('#f' + k).getAttribute('aria-invalid') === 'true' && check(k)));
 
-let lastSummary = '';
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const bad = Object.keys(RULES).filter(k => !check(k));
   if (bad.length) { $('#f' + bad[0]).focus(); return; }
 
-  const est = estimate(), pay = PAYMENTS.find(p => p.id === form.pay.value), date = form.date.value;
-  const code = 'VG' + date.slice(2).replace(/-/g, '') + '-' + Array.from(crypto.getRandomValues(new Uint8Array(4)), n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join('');
+  const est = estimate(), date = form.date.value;
+  const code = 'VHK' + date.slice(2).replace(/-/g, '') + '-' + Array.from(crypto.getRandomValues(new Uint8Array(4)), n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join('');
   const publicRows = [
     ['상품', pkg ? pkg.name : '골프장 예약'],
     ['골프장', est.course ? est.course.name : '추천 요청'],
     ['날짜', dateLabel(date)], ['인원', people + '명'],
     ['차량·픽업', form.car.value === 'yes' ? '필요' : '필요 없음'],
-    ['결제 방식', pay.name],
+    ['결제 방식', PAYMENT.name],
     ['예상 금액', est.total ? `${vnd(est.total)} (${krw(est.total)})` : '상담 후 안내']
   ];
   const personal = [['이름', form.name.value.trim()], ['연락처', form.phone.value.trim()]];
   const note = form.note.value.trim(); if (note) personal.push(['요청 사항', note]);
-  const text = rows => [`[VIET GOLF 예약 신청] ${code}`, ...rows.map(([k, v]) => `${k}: ${v}`)].join('\n');
 
   const btn = $('#submitBtn'), fe = $('#formErr'); fe.hidden = true;
   if (CONFIG.bookingEndpoint) {
     btn.disabled = true; btn.textContent = '신청하는 중…';
     try {
       const res = await fetch(CONFIG.bookingEndpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: new URLSearchParams([['예약번호', code], ...personal, ...publicRows]) });
-      if (!res.ok) throw new Error(res.status);
+      const result = await res.json(); // 접수처가 { ok: true }로 답해야 접수된 것으로 봄
+      if (!res.ok || !result.ok) throw new Error(result.error || res.status);
     } catch (err) {
-      fe.textContent = '신청이 전송되지 않았습니다. 다시 시도하거나 카카오톡으로 문의해 주세요.'; fe.hidden = false; return;
+      fe.textContent = `신청이 전송되지 않았습니다. 잠시 후 다시 시도하거나 전화(${CONFIG.company.phoneVn})로 알려주세요.`; fe.hidden = false; return;
     } finally { btn.disabled = false; btn.textContent = '예약 신청하기'; }
   }
 
-  lastSummary = text([...personal, ...publicRows]);
+  const live = !!CONFIG.bookingEndpoint; // 접수처가 없으면 '접수되었습니다'라고 안내하지 않음
+  $('#dnTitle').textContent = live ? '예약 신청이 접수되었습니다.' : '예약 신청 미리보기';
+  $('#dnPreview').hidden = live;
   $('#dnCode').textContent = code;
   $('#dnRows').replaceChildren(...publicRows.map(r => row(...r)));
-  $('#dnSend').hidden = !!CONFIG.bookingEndpoint;
-  $('#dnTele').href = teleUrl(text(publicRows)); // 이름·연락처는 주소에 넣지 않음
-  $('#dnPayMsg').textContent = pay.msg;
-  $('#dnBank').open = pay.id === 'bank';
-  renderBank(code);
   openDlg($('#doneDlg'));
 });
 
-$('#dnKakao').addEventListener('click', async () => {
-  const ok = await copyAndTell(lastSummary, '신청 내용을');
-  if (!ok) return;
-  if (CONFIG.kakaoUrl) window.open(CONFIG.kakaoUrl, '_blank', 'noopener');
-  else toast(`신청 내용을 복사했습니다. 카카오톡 ID ${CONFIG.kakaoId}에 붙여넣어 주세요.`);
+// 고정 버튼: 폼을 작성하는 중이면 바로 신청하고, 아니면 폼으로 이동
+$$('[data-book-cta]').forEach(a => a.addEventListener('click', e => {
+  const r = form.getBoundingClientRect();
+  if (r.top < 0 && r.bottom > innerHeight * .4) { e.preventDefault(); $('#submitBtn').click(); }
+}));
+// PC의 떠 있는 버튼이 패키지와 예약 폼의 버튼을 가리지 않도록, 그 구간이 보이는 동안 숨김
+const ctaZones = new Set();
+const ctaWatch = new IntersectionObserver(seen => {
+  seen.forEach(e => e.isIntersecting ? ctaZones.add(e.target) : ctaZones.delete(e.target));
+  $('#floatCta').classList.toggle('lg:inline-flex', !ctaZones.size);
 });
+['#packages', '#booking'].forEach(id => ctaWatch.observe($(id)));
 
-function renderBank(code) {
-  const line = (k, v, copy) => `<div class="flex min-h-[48px] items-center justify-between gap-3 py-1"><div><p class="text-sm text-mute">${k}</p><p class="num font-bold">${v}</p></div>${copy ? `<button type="button" class="copy" data-copy="${v}" data-label="${copy}">복사</button>` : ''}</div>`;
-  $('#dnBankBody').innerHTML = CONFIG.accounts.map(a => {
-    const qr = !a.vietqr ? '' : a.ready && a.bankCode
-      ? `<img class="mx-auto my-3 w-56" alt="VietQR 결제 코드" src="https://img.vietqr.io/image/${a.bankCode}-${a.number}-compact2.png?addInfo=${encodeURIComponent(code)}&accountName=${encodeURIComponent(a.holder)}">`
-      : `<div class="mx-auto my-3 grid h-44 w-44 place-items-center rounded-lg border-2 border-dashed border-line p-4 text-center text-sm leading-relaxed text-mute">법인 계좌를 등록하면 VietQR 코드가 표시됩니다</div>`;
-    return `<section class="border-b border-line pb-4 pt-1 [&+section]:pt-4"><h3 class="font-bold text-green">${a.label}</h3>
-      ${a.ready ? '' : '<p class="mt-2 rounded bg-red-50 px-3 py-2 text-sm font-semibold text-red-800">예시 계좌입니다. 입금하지 마세요.</p>'}
-      ${qr}${line('은행', a.bank)}${line('계좌번호', a.number, '계좌번호를')}${line('예금주', a.holder)}</section>`;
-  }).join('') + `<div class="pt-3">${line('입금 메모', code, '예약번호를')}</div>`;
+/* ===================== 가격표 (구글 시트) =====================
+   열 순서: 구분 | 이름 | 주중 1인 | 주말 1인 | 7인승 왕복 | 16인승 왕복 | 29인승 왕복 | 사이트에 표시 */
+function parseCsv(text) {
+  const rows = [[]]; let cell = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) { if (ch !== '"') cell += ch; else if (text[i + 1] === '"') { cell += '"'; i++; } else quoted = false; }
+    else if (ch === '"') quoted = true;
+    else if (ch === ',') { rows.at(-1).push(cell); cell = ''; }
+    else if (ch === '\n') { rows.at(-1).push(cell); cell = ''; rows.push([]); }
+    else if (ch !== '\r') cell += ch;
+  }
+  rows.at(-1).push(cell);
+  return rows.map(r => r.map(c => c.replace(/^\uFEFF/, '').trim()));
 }
-$('#dnBankBody').addEventListener('click', async e => {
-  const b = e.target.closest('[data-copy]'); if (!b) return;
-  if (await copyAndTell(b.dataset.copy, b.dataset.label)) { b.textContent = '복사됨'; setTimeout(() => b.textContent = '복사', 1800); }
-});
+function sheetCsvUrl(url) {
+  const m = url.match(/\/spreadsheets\/d\/([\w-]{20,})/); if (!m || m[1] === 'e') return url;
+  const gid = (url.match(/[?&#]gid=(\d+)/) || [])[1];
+  return `https://docs.google.com/spreadsheets/d/${m[1]}/gviz/tq?tqx=out:csv&headers=1` + (gid ? `&gid=${gid}` : '');
+}
+// 10만 동 미만은 0을 빠뜨린 입력으로 보고 '가격 문의'로 표시
+const money = v => { const n = Number(String(v || '').replace(/\D/g, '')); return n >= 100000 ? n : null; };
+const nameKey = v => String(v || '').replace(/\s/g, '').toLowerCase();
+
+function applyPrices(rows) {
+  const find = (kind, name) => rows.find(r => r[0] === kind && nameKey(r[1]) === nameKey(name));
+  if (!COURSES.some(c => find('골프장', c.name))) throw new Error('가격표 형식이 맞지 않습니다');
+  const off = r => !!r && /^(아니오|아니요|x|n|no|숨김)$/i.test(r[7] || '');
+  COURSES.forEach(c => {
+    const r = find('골프장', c.name) || [];
+    Object.assign(c, { wd: money(r[2]), we: money(r[3]), car: [money(r[4]), money(r[5]), money(r[6])], hidden: off(r) });
+  });
+  PACKAGES.forEach(p => {
+    const r = find('패키지', p.name) || [];
+    Object.assign(p, { wd: money(r[2]), we: money(r[3]), hidden: off(r) });
+  });
+  const rate = Number(String((rows.find(r => r[0] === '환율') || [])[2] || '').replace(',', '.'));
+  if (rate >= 3 && rate <= 10) CONFIG.krwPerVnd = rate / 100;
+}
+const clearPrices = () => {
+  COURSES.forEach(c => Object.assign(c, { wd: null, we: null, car: [null, null, null] }));
+  PACKAGES.forEach(p => Object.assign(p, { wd: null, we: null }));
+};
+async function loadPrices() {
+  if (!CONFIG.priceSheetUrl) return renderPrices();
+  // 시트를 읽는 동안이나 실패했을 때 옛 가격이 보이지 않도록 먼저 비움
+  clearPrices(); priceState = 'loading'; renderPrices();
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 8000);
+  try {
+    const res = await fetch(sheetCsvUrl(CONFIG.priceSheetUrl), { cache: 'no-store', credentials: 'omit', signal: stop.signal });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    applyPrices(parseCsv(await res.text())); priceState = 'ready';
+  } catch (err) { clearPrices(); priceState = 'failed'; console.warn('가격표를 불러오지 못했습니다:', err); }
+  clearTimeout(timer); renderPrices();
+}
 
 /* ===================== 시작 ===================== */
-renderCourses(); showPackage('day'); updateEstimate();
+function renderPrices() {
+  $$('[data-rate]').forEach(el => el.textContent = `100동 = ${(CONFIG.krwPerVnd * 100).toFixed(2)}원`);
+  if (pkg && pkg.hidden) setPackage(null);
+  renderCourses(); renderTabs(); renderCourseOptions(); updateEstimate();
+}
+loadPrices();
 </script>
 </body>
 </html>
